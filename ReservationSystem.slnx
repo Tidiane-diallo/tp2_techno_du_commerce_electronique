@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="PaymentService/PaymentService.csproj" />
+  <Project Path="ReservationService/ReservationService.csproj" />
+  <Project Path="ResourceService/ResourceService.csproj" />
+  <Project Path="UserService/UserService.csproj" />
+</Solution>

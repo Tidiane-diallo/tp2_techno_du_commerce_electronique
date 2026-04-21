@@ -1,0 +1,15 @@
+@"
+## Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+## Publish profiles (contiennent des infos sensibles)
+**/PublishProfiles/
+
+## User secrets
+secrets.json
+"@ | Out-File -Encoding utf8 .gitignore
